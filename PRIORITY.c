@@ -20,7 +20,7 @@ int main() {
         int min_pr = 9999;
         idx = -1;
 
-        // Find process with highest priority (lowest number)
+       
         for(i = 0; i < n; i++) {
             if(at[i] <= time && done[i] == 0) {
                 if(pr[i] < min_pr) {
@@ -39,7 +39,7 @@ int main() {
             done[idx] = 1;
             completed++;
         } else {
-            time++; // CPU idle
+            time++; 
         }
     }
 
